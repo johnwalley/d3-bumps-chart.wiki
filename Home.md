@@ -25,3 +25,6 @@ Here are some links I've found useful in developing this library.
 * [AuspeXeu/oxford-rowing: Oxford live bumps](https://github.com/AuspeXeu/oxford-rowing)
 * [Oxford Bumps](https://bumps.live/#/)
 * [http://www.cucbc.org/bumps/results/17/2](http://www.cucbc.org/bumps/results/17/2)
+* [http://www.cityrc.co.uk/bumps/bumps-information/109-brief-history-of-john-jenner-trophy](http://www.cityrc.co.uk/bumps/bumps-information/109-brief-history-of-john-jenner-trophy)
+* [06 - Bumping Races | Scoins.net | DJS](http://www.scoins.net/bookwork/blog-3/2007-essays/06---bumping-races.html)
+* [Microsoft Word - Reflections in one sequence.doc](https://www.friendsofcambridgecentrallibrary.co.uk/uploads/7/2/0/2/72026679/reflections_on_cambridgeshire_collection_additions.pdf)
